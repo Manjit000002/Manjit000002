@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hey, I'm Your Name!</h1>
+<h1 align="center">👋 Hey, I'm Manjit Banyal!</h1>
 
 <h3 align="center">💻 Python Developer | C/C++ Programmer | Data Analyst | Digital Marketing Enthusiast</h3>
 
